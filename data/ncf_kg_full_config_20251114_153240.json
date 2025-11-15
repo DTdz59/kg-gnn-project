@@ -1,0 +1,12 @@
+{
+  "dim_mf": 64,
+  "dim_mlp": 64,
+  "kg_dim": 32,
+  "lr": 0.001,
+  "epochs": 20,
+  "steps_per_epoch": 68,
+  "batch_users": 2048,
+  "neg_per_pos": 4,
+  "max_eval_users": 2000,
+  "neg_pool_size": 1000
+}

@@ -1,0 +1,17 @@
+{
+  "stage": "D5",
+  "model": "implicit.BPR",
+  "factors": 64,
+  "lr": 0.05,
+  "reg": 0.01,
+  "iter": 50,
+  "k": 10,
+  "recall_at_10_val": 0.07000353808495736,
+  "ndcg_at_10_val": 0.05412512026060927,
+  "users_eval": 138493,
+  "empty_rate": 0.0,
+  "train_time_s": 133.5490219593048,
+  "eval_time_s": 72.69249963760376,
+  "n_users": 138493,
+  "n_items": 26659
+}

@@ -1,0 +1,2 @@
+stage,model,recall@10,ndcg@10,users_eval,empty_rate,train_time_s,eval_time_s
+D5,implicit.BPR,0.07000353808495736,0.05412512026060927,138493,0.0,133.5490219593048,72.69249963760376
